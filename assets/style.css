@@ -1,0 +1,199 @@
+body {
+    background-color: #f8f9fa;
+    padding-bottom: 40px;
+}
+
+.header {
+    background: linear-gradient(135deg, #0d6efd, #0b5ed7);
+    color: white;
+    padding: 28px 0;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+}
+
+.header h1 {
+    margin: 0;
+    font-weight: 600;
+    font-size: 1.75rem;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    border-radius: 12px;
+}
+
+.card-header {
+    background-color: #fff;
+    border-bottom: 2px solid #f0f0f0;
+    padding: 16px 20px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    border-radius: 12px 12px 0 0 !important;
+}
+
+.card-header .badge {
+    font-size: 0.75rem;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.form-label {
+    font-weight: 500;
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+}
+
+.form-control, .form-select {
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-size: 0.95rem;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 3px rgba(13,110,253,0.12);
+}
+
+.invalid-feedback {
+    font-size: 0.82rem;
+}
+
+.table-container {
+    margin-top: 24px;
+}
+
+.table {
+    margin-bottom: 0;
+    font-size: 0.92rem;
+}
+
+.table thead th {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #dee2e6;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #495057;
+    padding: 12px 10px;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 12px 10px;
+    vertical-align: middle;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.grand-total-row {
+    background-color: #0d6efd !important;
+    color: white;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.grand-total-row td {
+    padding: 14px 10px !important;
+    border-bottom: none;
+}
+
+.badge-edit {
+    cursor: pointer;
+    padding: 6px 14px;
+    font-size: 0.8rem;
+    border-radius: 6px;
+    transition: background-color 0.15s ease;
+}
+
+.badge-edit:hover {
+    background-color: #0b5ed7;
+}
+
+.btn-submit {
+    padding: 10px 28px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.btn-cancel {
+    padding: 10px 28px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+#cancel-edit {
+    display: none;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.form-error {
+    color: #dc3545;
+    font-size: 0.85rem;
+    margin-top: 4px;
+    display: none;
+}
+
+.form-error.visible {
+    display: block;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: #6c757d;
+}
+
+.empty-state p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.toast-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+}
+
+.toast {
+    min-width: 280px;
+}
+
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 1.3rem;
+    }
+
+    .card-body {
+        padding: 16px;
+    }
+
+    .table thead th,
+    .table tbody td {
+        padding: 8px 6px;
+        font-size: 0.82rem;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions .btn {
+        width: 100%;
+    }
+}
